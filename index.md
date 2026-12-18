@@ -42,7 +42,11 @@ author_profile: true
 3) Poster : 2024 AAS Summer Meeting (June 9-13, 2024)  <br />
 4) Talk : PWN workshop at Columbia University (Virtual; July 28-29, 2025)  <br />
 5) Poster : 2025 HEAD Meeting (October 12-17, 2025)  <br />
+6) Talk : 2026 KAS Spring Meeting (April 8-10, 2021)  <br />
+7) Talk : 2026 UTokyo PeVatron Workshop (April 21-22, 2026)  <br />
+
 
 # Award and Grant
-1) 대학원 대통령 과학 장학금 (2025 - )  <br /> 
-2) 박사과정생연구장려금 (2025 - )  <br />
+1) 앨트웰 민초 장학금 (2016 - 2021)   <br /> 
+2) 대학원 대통령 과학 장학금 (2025 - )  <br /> 
+3) 박사과정생연구장려금 (2025 - )  <br />
