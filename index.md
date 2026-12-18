@@ -35,6 +35,12 @@ author_profile: true
 3) X-ray studies of PSR J1838−0655 and its wind nebula associated with HESS J1837−069 and 1LHAASO J1837−0654u (August 11, 2025)  <br />
 [https://iopscience.iop.org/article/10.3847/1538-4357/adfa08](https://iopscience.iop.org/article/10.3847/1538-4357/adfa08)  <br />
 
+4) A Comprehensive X-Ray Characterization of the Pulsar Wind Nebula CTB 87: Evidence for Reverse-shock Interaction from Its X-Ray and Broadband Emissions  (November 20, 2026) <br />
+[https://iopscience.iop.org/article/10.3847/1538-4357/aeb6b7/meta](https://iopscience.iop.org/article/10.3847/1538-4357/aeb6b7/meta)   <br />
+
+5) A Multi-Wavelength Correlation Study of Rotation-Powered Pulsars and Their Nebulae  (Accepted December 9, 2026)   <br /> 
+[https://arxiv.org/html/2612.14675v1](https://arxiv.org/html/2612.14675v1)   <br />
+
 
 # Presentation
 1) Talk : 2021 KAS Fall Meeting (October 13-15, 2021)  <br />
