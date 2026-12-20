@@ -27,9 +27,11 @@ cv:
     Interests:
       - name: High-Energy Astrophysics
         icon: fa-solid fa-star
+        summary: "Pulsar Wind Nebulae (PWNe), Supernova Remnants (SNRs), Magnetars, Galactic PeVatrons, TeV Gamma-Ray Counterparts"
         keywords: "Pulsar Wind Nebulae (PWNe), Supernova Remnants (SNRs), Magnetars, Galactic PeVatrons, TeV Gamma-Ray Counterparts"
       - name: Observations & Modeling
         icon: fa-solid fa-chart-line
+        summary: "Time-Dependent Broadband SED Modeling, X-Ray Timing and Spectroscopy (Chandra, XMM-Newton, NuSTAR, NICER, Swift)"
         keywords: "Time-Dependent Broadband SED Modeling, X-Ray Timing and Spectroscopy (Chandra, XMM-Newton, NuSTAR, NICER, Swift)"
 
     Awards:
@@ -165,9 +167,11 @@ cv:
     Skills:
       - name: X-Ray Data Analysis
         icon: fa-solid fa-satellite
+        summary: "CIAO (Chandra), SAS (XMM-Newton), NuSTARDAS (NuSTAR), HEASoft, XSPEC"
         keywords: "CIAO (Chandra), SAS (XMM-Newton), NuSTARDAS (NuSTAR), HEASoft, XSPEC"
       - name: Scientific Computing
         icon: fa-solid fa-code
+        summary: "Python, NumPy, SciPy, Astropy, Matplotlib, Numerical SED Modeling"
         keywords: "Python, NumPy, SciPy, Astropy, Matplotlib, Numerical SED Modeling"
 
     Languages:

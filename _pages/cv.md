@@ -3,7 +3,7 @@ layout: cv
 permalink: /cv/
 title: CV
 nav: true
-nav_order: 4
+nav_order: 1
 cv_pdf: /assets/rendercv/rendercv_output/Chanho_Kim_CV.pdf
 cv_format: rendercv # options: rendercv, jsonresume
 description: Curriculum Vitae of Chanho Kim — High-Energy Astrophysics, Chungbuk National University.
