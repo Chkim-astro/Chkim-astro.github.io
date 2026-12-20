@@ -91,18 +91,15 @@ Full publication records are also available on [ORCID](https://orcid.org/0000-00
 
 ## Talks & Awards
 
-### Oral Presentations
+### Presentations
 
 - **2026 UTokyo PeVatron Workshop** — *April 21–22, 2026*
 - **2026 KAS Spring Meeting** (Korean Astronomical Society) — *April 8–10, 2026*
+- **2025 HEAD Meeting** (AAS High Energy Astrophysics Division) — *October 12–17, 2025*
 - **PWN Workshop at Columbia University** (Virtual) — *July 28–29, 2025*
+- **2024 AAS Summer Meeting** (American Astronomical Society) — *June 9–13, 2024*
 - **2023 KAS Fall Meeting** (Korean Astronomical Society) — *October 18–20, 2023*
 - **2021 KAS Fall Meeting** (Korean Astronomical Society) — *October 13–15, 2021*
-
-### Poster Presentations
-
-- **2025 HEAD Meeting** (AAS High Energy Astrophysics Division) — *October 12–17, 2025*
-- **2024 AAS Summer Meeting** (American Astronomical Society) — *June 9–13, 2024*
 
 ### Scholarship & Grants
 
