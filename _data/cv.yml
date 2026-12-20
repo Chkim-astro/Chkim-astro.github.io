@@ -1,0 +1,174 @@
+cv:
+  name: Chanho Kim
+  label: Ph.D. Candidate in High-Energy Astrophysics
+  email:
+    - chkim3867@chungbuk.ac.kr
+    - chan814391@gmail.com
+  location: Cheongju, South Korea
+  image: ""
+  summary: Ph.D. candidate in High-Energy Astrophysics at Chungbuk National University specializing in Pulsar Wind Nebulae (PWNe), Supernova Remnants (SNRs), broadband X-ray observations, and time-dependent multi-zone SED modeling.
+
+  social_networks:
+    - network: ORCID
+      username: 0000-0003-0226-9524
+    - network: GitHub
+      username: Chkim-astro
+
+  sections:
+    Education:
+      - institution: Chungbuk National University
+        location: Cheongju, South Korea
+        url: https://astro.chungbuk.ac.kr/
+        area: Astronomy and Space Science (High-Energy Astrophysics)
+        studyType: Ph.D. Candidate
+        start_date: 2023
+        end_date: present
+        highlights:
+          - Research focus on Pulsar Wind Nebulae (PWNe), Supernova Remnants (SNRs), and magnetars.
+          - Developing time-dependent multi-zone broadband SED and spatial evolution models for PWNe.
+
+    Interests:
+      - name: High-Energy Astrophysics
+        icon: fa-solid fa-star
+        keywords: "Pulsar Wind Nebulae (PWNe), Supernova Remnants (SNRs), Magnetars, Galactic PeVatrons, TeV Gamma-Ray Counterparts"
+      - name: Observations & Modeling
+        icon: fa-solid fa-chart-line
+        keywords: "Time-Dependent Broadband SED Modeling, X-Ray Timing and Spectroscopy (Chandra, XMM-Newton, NuSTAR, NICER, Swift)"
+
+    Awards:
+      - title: Presidential Science Scholarship for Graduate Students
+        date: 2025
+        awarder: Ministry of Science and ICT / Korea Student Aid Foundation
+        summary: National scholarship awarded for academic excellence and research potential in natural sciences and engineering (2025 - present).
+
+      - title: Ph.D. Candidate Research Grant
+        date: 2025
+        awarder: National Research Foundation of Korea (NRF)
+        summary: Competitive national fellowship supporting independent doctoral research (2025 - present).
+
+      - title: Altwell Mincho Scholarship
+        date: 2016
+        awarder: Altwell Mincho Foundation
+        summary: Merit-based scholarship recipient (2016 - 2021).
+
+    Publications:
+      - title: "A Multi-Wavelength Correlation Study of Rotation-Powered Pulsars and Their Nebulae"
+        authors:
+          - Haneul Jeong
+          - Chanho Kim
+          - Jaegeun Park
+          - Hongjun An
+        publisher: The Astrophysical Journal (Accepted)
+        releaseDate: 2026-12-09
+        url: https://arxiv.org/abs/2612.14675
+
+      - title: "A Comprehensive X-Ray Characterization of the Pulsar Wind Nebula CTB 87: Evidence for Reverse-shock Interaction from Its X-Ray and Broadband Emissions"
+        authors:
+          - Jaegeun Park
+          - Jason Alford
+          - Hongjun An
+          - Joseph D. Gelfand
+          - Chanho Kim
+          - Kaya Mori
+          - Samar Safi-Harb
+        publisher: The Astrophysical Journal, 1012(1), 47
+        releaseDate: 2026-11-20
+        url: https://iopscience.iop.org/article/10.3847/1538-4357/aeb6b7
+
+      - title: "X-Ray Studies of PSR J1838-0655 and Its Wind Nebula Associated with HESS J1837-069 and 1LHAASO J1837-0654u"
+        authors:
+          - Minseo Park
+          - Jaegeun Park
+          - Chanho Kim
+          - Hongjun An
+        publisher: The Astrophysical Journal, 991(1), 43
+        releaseDate: 2025-09-20
+        url: https://iopscience.iop.org/article/10.3847/1538-4357/adfa08
+
+      - title: "Multiwavelength Study of HESS J0632+057: New Insights into Pulsar-Disk Interaction"
+        authors:
+          - Jaegeun Park
+          - Hongjun An
+          - Chanho Kim
+          - VERITAS Collaboration
+        publisher: The Astrophysical Journal, 991(1), 28
+        releaseDate: 2025-09-20
+        url: https://iopscience.iop.org/article/10.3847/1538-4357/adf6b6
+
+      - title: "Investigation of the Nonthermal X-Ray Emission from the Supernova Remnant CTB 37B Hosting the Magnetar CXOU J171405.7-381031"
+        authors:
+          - Chanho Kim
+          - Jaegeun Park
+          - Hongjun An
+          - Kaya Mori
+          - Stephen P. Reynolds
+          - Samar Safi-Harb
+          - Shuo Zhang
+        publisher: The Astrophysical Journal, 977(2), 163
+        releaseDate: 2024-12-01
+        url: https://iopscience.iop.org/article/10.3847/1538-4357/ad938c
+
+      - title: "X-Ray Characterization of the Pulsar PSR J1849-0001 and Its Wind Nebula G32.64+0.53 Associated with TeV Sources Detected by H.E.S.S., HAWC, Tibet ASgamma, and LHAASO"
+        authors:
+          - Chanho Kim
+          - Jaegeun Park
+          - Jooyun Woo
+          - Sarah Silverman
+          - Hongjun An
+          - Aya Bamba
+          - Kaya Mori
+          - Stephen P. Reynolds
+          - Samar Safi-Harb
+        publisher: The Astrophysical Journal, 960(1), 78
+        releaseDate: 2024-01-01
+        url: https://iopscience.iop.org/article/10.3847/1538-4357/ad0ecd
+
+      - title: "A Broadband X-Ray Study of the Rabbit Pulsar Wind Nebula Powered by PSR J1418-6058"
+        authors:
+          - Jaegeun Park
+          - Chanho Kim
+          - Jooyun Woo
+          - Hongjun An
+          - Kaya Mori
+          - Stephen P. Reynolds
+          - Samar Safi-Harb
+        publisher: The Astrophysical Journal, 945(1), 66
+        releaseDate: 2023-03-01
+        url: https://iopscience.iop.org/article/10.3847/1538-4357/acba0e
+
+      - title: "X-Ray Studies of the Pulsar PSR J1420-6048 and Its TeV Pulsar Wind Nebula in the Kookaburra Region"
+        authors:
+          - Jaegeun Park
+          - Chanho Kim
+          - Jooyun Woo
+          - Hongjun An
+          - Kaya Mori
+          - Stephen P. Reynolds
+          - Samar Safi-Harb
+        publisher: The Astrophysical Journal, 945(1), 33
+        releaseDate: 2023-03-01
+        url: https://iopscience.iop.org/article/10.3847/1538-4357/acb1b0
+
+    Projects:
+      - name: Time-Dependent Multi-Zone PWN Evolution & SED Modeling
+        summary: Developing a time-dependent 1D hydrodynamic and leptonic radiation model that jointly reproduces broadband SEDs and spatially resolved multi-wavelength profiles of pulsar wind nebulae (e.g., G54.1+0.3, CTB 87).
+        highlights:
+          - Couples SNR/PWN shock evolution with radial magnetic-field and velocity profiles and energy-dependent particle transport.
+          - Generates projected Radio, X-ray, and TeV surface brightness maps and radial X-ray photon index profiles.
+
+      - name: Broadband X-Ray Characterization of Galactic PeVatrons & Magnetar SNRs
+        summary: Joint Chandra, XMM-Newton, NuSTAR, NICER, and Swift timing and spectroscopic studies of TeV-associated PWNe (PSR J1849-0001, CTB 87, PSR J1838-0655, Rabbit, Kookaburra) and magnetar-hosting SNR CTB 37B.
+
+    Skills:
+      - name: X-Ray Data Analysis
+        icon: fa-solid fa-satellite
+        keywords: "CIAO (Chandra), SAS (XMM-Newton), NuSTARDAS (NuSTAR), HEASoft, XSPEC"
+      - name: Scientific Computing
+        icon: fa-solid fa-code
+        keywords: "Python, NumPy, SciPy, Astropy, Matplotlib, Numerical SED Modeling"
+
+    Languages:
+      - name: Korean
+        summary: "Native"
+      - name: English
+        summary: "Fluent (Academic & Professional)"
