@@ -54,75 +54,23 @@ My research focuses on understanding particle acceleration, relativistic outflow
 To simultaneously reproduce the broadband spectral energy distribution (SED) and spatially resolved multi-wavelength profiles of pulsar wind nebulae, I develop a time-dependent 1D PWN evolution model that couples shock dynamics, radial magnetic-field and flow profiles, and energy-dependent relativistic lepton transport.
 
 <div class="row mt-3">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="lazy" path="assets/img/research/anim_sed_los.gif" title="Time-dependent broadband SED evolution" class="img-fluid rounded z-depth-1" zoomable=true %}
+    <div class="col-sm-6 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/research/anim_radius_evolution.gif" title="PWN and SNR shock radius evolution" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="lazy" path="assets/img/research/anim_radius_evolution.gif" title="PWN and SNR shock radius evolution" class="img-fluid rounded z-depth-1" zoomable=true %}
+    <div class="col-sm-6 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/research/anim_sed_los.gif" title="Time-dependent broadband SED evolution" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
 </div>
-<div class="caption">
-    <b>Left:</b> Time evolution of the line-of-sight integrated broadband SED (synchrotron and inverse Compton components) compared with multi-wavelength observations from radio to TeV/PeV energies. <b>Right:</b> Expansion history of the SNR forward shock, reverse shock, and PWN boundary radius over 2.8 kyr.
-</div>
-
 <div class="row mt-3">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="lazy" path="assets/img/research/anim_flux_radio.gif" title="Projected Radio emission map" class="img-fluid rounded z-depth-1" zoomable=true %}
+    <div class="col-sm-6 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/research/anim_gamma_xray.gif" title="Radial X-ray photon index profile" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="lazy" path="assets/img/research/anim_flux_xray.gif" title="Projected X-ray emission map" class="img-fluid rounded z-depth-1" zoomable=true %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="lazy" path="assets/img/research/anim_flux_tev.gif" title="Projected TeV gamma-ray emission map" class="img-fluid rounded z-depth-1" zoomable=true %}
+    <div class="col-sm-6 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/research/anim_sbp_xray.gif" title="Radial X-ray surface brightness profile" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
 </div>
 <div class="caption">
-    Projected 2D surface brightness maps in the <b>Radio</b> (left), <b>X-ray</b> (middle), and <b>TeV gamma-ray</b> (right) bands. Cyan and dashed yellow circles mark the PWN boundary and SNR forward shock, respectively.
-</div>
-
-<div class="row mt-3">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="lazy" path="assets/img/research/anim_sbp_xray.gif" title="Radial X-ray surface brightness profile" class="img-fluid rounded z-depth-1" zoomable=true %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="lazy" path="assets/img/research/anim_gamma_xray.gif" title="Radial X-ray photon index profile" class="img-fluid rounded z-depth-1" zoomable=true %}
-    </div>
-</div>
-<div class="caption">
-    <b>Left:</b> Model X-ray surface brightness profile compared with observational data. <b>Right:</b> Radial X-ray photon index $$\Gamma(r)$$ illustrating progressive synchrotron cooling with distance from the pulsar.
-</div>
-
-<div class="row mt-3">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="lazy" path="assets/img/research/anim_particles_gt1TeV.gif" title="Spatial distribution of E > 1 TeV electrons" class="img-fluid rounded z-depth-1" zoomable=true %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="lazy" path="assets/img/research/anim_particles_lt100GeV.gif" title="Spatial distribution of E < 100 GeV electrons" class="img-fluid rounded z-depth-1" zoomable=true %}
-    </div>
-</div>
-<div class="caption">
-    Spatial distribution of relativistic leptons with $$E > 1\ \mathrm{TeV}$$ (left) versus $$E < 100\ \mathrm{GeV}$$ (right), illustrating rapid radiative burn-off of multi-TeV particles near the center compared to broad transport of lower-energy particles.
-</div>
-
-<div class="row mt-3">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="lazy" path="assets/img/research/anim_profile_B.gif" title="Radial magnetic field profile B(r)" class="img-fluid rounded z-depth-1" zoomable=true %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="lazy" path="assets/img/research/anim_profile_V.gif" title="Radial bulk flow velocity profile V(r)" class="img-fluid rounded z-depth-1" zoomable=true %}
-    </div>
-</div>
-<div class="caption">
-    Time-evolving radial profiles of the magnetic field strength $$B(r)$$ (left) and bulk flow velocity $$V(r)$$ (right) across the PWN and surrounding SNR ejecta.
-</div>
-
-<div class="row justify-content-sm-center mt-3">
-    <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.liquid loading="lazy" path="assets/img/research/anim_compare_1d_white.gif" title="Normalized 1D multi-wavelength surface brightness profiles" class="img-fluid rounded z-depth-1" zoomable=true %}
-    </div>
-</div>
-<div class="caption">
-    Comparison of normalized 1D projected surface brightness profiles across radio, X-ray, and TeV gamma-ray bands.
+    <b>Top-left:</b> Expansion history of the SNR forward shock, reverse shock, and PWN boundary radius over 2.8 kyr. <b>Top-right:</b> Time evolution of the line-of-sight integrated broadband SED (synchrotron and inverse Compton components) compared with multi-wavelength observations from radio to TeV/PeV energies. <b>Bottom-left:</b> Radial X-ray photon index $$\Gamma(r)$$ illustrating progressive synchrotron cooling with distance from the pulsar. <b>Bottom-right:</b> Model X-ray surface brightness profile compared with observational measurements.
 </div>
 
 ---
