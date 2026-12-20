@@ -174,8 +174,3 @@ cv:
         summary: "Python, NumPy, SciPy, Astropy, Matplotlib, Numerical SED Modeling"
         keywords: "Python, NumPy, SciPy, Astropy, Matplotlib, Numerical SED Modeling"
 
-    Languages:
-      - name: Korean
-        summary: "Native"
-      - name: English
-        summary: "Fluent (Academic & Professional)"
