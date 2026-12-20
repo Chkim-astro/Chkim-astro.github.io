@@ -70,7 +70,7 @@ To simultaneously reproduce the broadband spectral energy distribution (SED) and
     </div>
 </div>
 <div class="caption">
-    <b>Top-left:</b> Expansion history of the SNR forward shock, reverse shock, and PWN boundary radius over 2.8 kyr. <b>Top-right:</b> Time evolution of the line-of-sight integrated broadband SED (synchrotron and inverse Compton components) compared with multi-wavelength observations from radio to TeV/PeV energies. <b>Bottom-left:</b> Radial X-ray photon index $$\Gamma(r)$$ illustrating progressive synchrotron cooling with distance from the pulsar. <b>Bottom-right:</b> Model X-ray surface brightness profile compared with observational measurements.
+    <b>Top-left:</b> Expansion history of the SNR forward shock, reverse shock, and PWN boundary radius over 2.8 kyr. <b>Top-right:</b> Time evolution of the line-of-sight integrated broadband SED (synchrotron and inverse Compton components) compared with multi-wavelength observations from radio to TeV/PeV energies. <b>Bottom-left:</b> Radial X-ray photon index illustrating progressive synchrotron cooling with distance from the pulsar. <b>Bottom-right:</b> Model X-ray surface brightness profile compared with observational measurements.
 </div>
 
 ---
@@ -104,7 +104,7 @@ Full publication records are also available on [ORCID](https://orcid.org/0000-00
 - **2025 HEAD Meeting** (AAS High Energy Astrophysics Division) — *October 12–17, 2025*
 - **2024 AAS Summer Meeting** (American Astronomical Society) — *June 9–13, 2024*
 
-### Honors, Fellowships & Grants
+### Scholarship & Grants
 
 - **Presidential Science Scholarship for Graduate Students** (대학원 대통령 과학 장학금) — *2025 – Present*
 - **Ph.D. Candidate Research Grant** (박사과정생연구장려금), National Research Foundation of Korea (NRF) — *2025 – Present*
