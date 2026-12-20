@@ -1,12 +1,10 @@
 cv:
   name: Chanho Kim
   label: Ph.D. Candidate in High-Energy Astrophysics
-  email:
-    - chkim3867@chungbuk.ac.kr
-    - chan814391@gmail.com
+  email: chkim3867@chungbuk.ac.kr
   location: Cheongju, South Korea
   image: ""
-  summary: Ph.D. candidate in High-Energy Astrophysics at Chungbuk National University specializing in Pulsar Wind Nebulae (PWNe), Supernova Remnants (SNRs), broadband X-ray observations, and time-dependent multi-zone SED modeling.
+  summary: "Ph.D. candidate in High-Energy Astrophysics at Chungbuk National University specializing in Pulsar Wind Nebulae (PWNe), Supernova Remnants (SNRs), broadband X-ray observations, and time-dependent multi-zone SED modeling. Alternative email: chan814391@gmail.com."
 
   social_networks:
     - network: ORCID
@@ -37,16 +35,22 @@ cv:
 
     Awards:
       - title: Presidential Science Scholarship for Graduate Students
+        authors:
+          - "Ministry of Science and ICT / Korea Student Aid Foundation"
         date: 2025
         awarder: Ministry of Science and ICT / Korea Student Aid Foundation
         summary: National scholarship awarded for academic excellence and research potential in natural sciences and engineering (2025 - present).
 
       - title: Ph.D. Candidate Research Grant
+        authors:
+          - "National Research Foundation of Korea (NRF)"
         date: 2025
         awarder: National Research Foundation of Korea (NRF)
         summary: Competitive national fellowship supporting independent doctoral research (2025 - present).
 
       - title: Altwell Mincho Scholarship
+        authors:
+          - "Altwell Mincho Foundation"
         date: 2016
         awarder: Altwell Mincho Foundation
         summary: Merit-based scholarship recipient (2016 - 2021).
