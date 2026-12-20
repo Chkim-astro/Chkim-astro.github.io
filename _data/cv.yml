@@ -1,10 +1,9 @@
 cv:
   name: Chanho Kim
-  label: Ph.D. Candidate in High-Energy Astrophysics
-  email: chkim3867@chungbuk.ac.kr
+  headline: Ph.D. Candidate in High-Energy Astrophysics
   location: Cheongju, South Korea
-  image: ""
-  summary: "Ph.D. candidate in High-Energy Astrophysics at Chungbuk National University specializing in Pulsar Wind Nebulae (PWNe), Supernova Remnants (SNRs), broadband X-ray observations, and time-dependent multi-zone SED modeling. Alternative email: chan814391@gmail.com."
+  email: chkim3867@chungbuk.ac.kr
+  website: https://chkim-astro.github.io
 
   social_networks:
     - network: ORCID
